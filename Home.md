@@ -1,3 +1,3 @@
 Welcome to the mininet_ospf_bgp wiki!
 
-The network topology and addresses are available [here](mininet_ospf_bgp/I2RS Hackathon - Mininet Network with OSPF and BGP.pdf)
+The network topology and addresses are available [here](https://github.com/edwinsc/mininet_ospf_bgp/blob/master/I2RS%20Hackathon%20-%20Mininet%20Network%20with%20OSPF%20and%20BGP.pdf)
